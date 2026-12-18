@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f1209"/>
+      <stop offset="50%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#120b06"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="38%" r="34%">
+      <stop offset="0%" stop-color="#fed7aa" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#ea580c" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7c2d12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="200" cy="225" r="115" fill="url(#sun)"/>
+  <circle cx="200" cy="225" r="64" fill="#fb923c" opacity="0.85"/>
+  <!-- Desert dunes layers -->
+  <path d="M0 320 Q120 265 235 320 T400 295 L400 600 L0 600 Z" fill="#431407" opacity="0.88"/>
+  <path d="M0 385 Q140 345 270 390 T400 370 L400 600 L0 600 Z" fill="#1c0d06" opacity="0.95"/>
+  <circle cx="315" cy="120" r="24" fill="#38bdf8" opacity="0.35"/>
+  <text x="200" y="516" text-anchor="middle" fill="#f8fafc" font-family="Inter,system-ui,sans-serif" font-size="26" font-weight="800" letter-spacing="4">DUNE: PART TWO</text>
+  <text x="200" y="544" text-anchor="middle" fill="#fed7aa" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="2.5">DESERT POWER</text>
+</svg>
